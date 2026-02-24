@@ -1,0 +1,1 @@
+# get devices example placeholder
